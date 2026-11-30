@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/eS6tu2Mdi7d8uhKEC">
+  <a href="https://share.google/5FE4fVqb2q9dHpMFg">
     <img src="https://img.shields.io/badge/Download%20Now-607D8B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=607D8B" alt="Download" />
   </a>
 </div>
@@ -124,7 +124,7 @@ Browse the library, select your loadout, and apply. Changes appear on your next 
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/eS6tu2Mdi7d8uhKEC">
+  <a href="https://share.google/5FE4fVqb2q9dHpMFg">
     <img src="https://img.shields.io/badge/Get%20Started-607D8B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=607D8B" alt="Download" />
   </a>
 </div>
@@ -226,7 +226,7 @@ Simply close the app. No system files are permanently modified.
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/eS6tu2Mdi7d8uhKEC">
+  <a href="https://share.google/5FE4fVqb2q9dHpMFg">
     <img src="https://img.shields.io/badge/Try%20Now-607D8B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=607D8B" alt="Download" />
   </a>
 </div>
